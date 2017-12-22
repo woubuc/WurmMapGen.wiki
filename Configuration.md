@@ -74,7 +74,7 @@ It is best to keep this between 128 and 512. A tile size smaller than 128 will c
 If this is enabled, the map tiles will be shaded based on their elevation. This gives a somewhat 'pseudo-3d' look to the map. Disable for a more flat 'top-down' look.
 
 #### mapShadingModifier
-This modifier lets you adjust how "hard" the shadows and lights on the map will be, if shading is enabled. This can be useful if you have a very flat landscape, to make the elevation a bit more noticeable. A lower number mean less shadows, higher means more shadows. This is a multiplier so for the best result, keep this between 0.5 - 1.5, otherwise your map will become very "black & white".
+This modifier lets you adjust how "hard" the shadows and lights on the map will be, if shading is enabled. This can be useful if you have a very flat landscape, to make the elevation a bit more noticeable. A lower number mean less shadows, higher means more shadows. The amount of light or shadow will be multiplied by this number, so for the best results keep this between 0.8 - 1.2 (if you want the map completely flat, it's better to just turn off `mapGenerateShading` instead).
 
 [[https://github.com/woubuc/WurmMapGen/blob/master/docs/shading-modifier-comparison.png|alt=Comparison of shading modifier values]]
 
