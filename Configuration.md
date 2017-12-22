@@ -40,6 +40,8 @@ This sets the marker types to be used on the map. There are three possible value
 - `2`: new markers (default value starting with v2.1.0). These markers use slightly different colours, and deed marker icons are based on deed size. Used on the [World of Wonders map](http://ns533899.ip-149-56-243.net:84/).
 - `3`: labels. Instead of using the typical markers, this map uses text labels with the deed name for deeds, and smaller icons for other locations.
 
+[[https://github.com/woubuc/WurmMapGen/blob/master/docs/marker-types-comparison.png|alt=Comparison of marker types]]
+
 
 ## Map layers
 Choose which layers to load and display on the map. When viewing the map, users can enable or disable layers as they like, but they are limited to the layers enabled in these settings.
