@@ -65,8 +65,18 @@ These settings give some control in how the map tiles are generated.
 #### mapGeneratorThreads
 The number of threads to use for map generation. Should be a number between 1 and the number of cores on your machine. Threads are used to process more data simultaneously. A higher number of threads means the application will put more strain on your CPU, but it will complete faster. Lower numbers go easier on your machine but it will take longer to complete.
 
+#### mapTileSize
+The size of a map tile as it is loaded in the browser. This should always be a power of 2 (64, 128, 256, 512, 1024, ...) because that is how the Wurm maps work. Smaller tiles mean more files which take longer to generate, but use a bit less memory (though the different is not that big). Larger tiles mean less files.
+
+It is best to keep this between 128 and 512. A tile size smaller than 128 will cause many browsers to choke because of the number of tiles required to fill the screen.
+
 #### mapGenerateShading
 If this is enabled, the map tiles will be shaded based on their elevation. This gives a somewhat 'pseudo-3d' look to the map. Disable for a more flat 'top-down' look.
+
+#### mapShadingModifier
+This modifier lets you adjust how "hard" the shadows and lights on the map will be, if shading is enabled. This can be useful if you have a very flat landscape, to make the elevation a bit more noticeable. A lower number mean less shadows, higher means more shadows. This is a multiplier so for the best result, keep this between 0.5 - 1.5, otherwise your map will become very "black & white".
+
+[[https://github.com/woubuc/WurmMapGen/blob/master/docs/shading-modifier-comparison.png|alt=Comparison of shading modifier values]]
 
 #### mapShadePaths
 Also generates shading on paved tiles. Disable this to display all paved tiles in the same colour, independent of elevation.
