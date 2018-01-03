@@ -55,8 +55,15 @@ Loads and displays deeds on the map. Includes deed borders and basic deed inform
 #### showGuardTowers
 Loads and displays guard towers on the map, including their area borders.
 
+Includes kingdom towers from the _kingdom items_ mod.
+
 #### showStructures
 Loads and displays structures (buildings) on the map.
+
+#### showPortals
+Loads and displays portals on the map.
+
+Includes portals from the _new portals_ mod.
 
 
 ## Map generation settings
@@ -86,10 +93,3 @@ Displays water on tiles under the water level.
 
 #### mapGenerateBridges
 Loads and displays bridges on the map.
-
-
-## Debugging settings
-These options are meant for debugging, and should only be used if you are identifying bugs to report.
-
-#### Verbose
-Enables more detailed logging output
