@@ -2,7 +2,7 @@
 
 ### Installation
 - Download the [latest release](https://github.com/woubuc/WurmMapGen/releases/latest)
-- Extract the downloaded archive
+- Extract the downloaded archive and place it in a directory of your choosing (this is not a mod so don't put it in your 'mods' directory)
 - Adjust the [[settings in the properties file|Configuration]]
 
 ### Running the map generator
