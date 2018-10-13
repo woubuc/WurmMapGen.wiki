@@ -27,7 +27,8 @@ You're free to use any other server software, the only thing it needs to be able
 Now we're ready to actually configure the map generator
 
 - Get the latest version from the [releases page](https://github.com/woubuc/WurmMapGen/releases)
-- Extract the downloaded zip archive to a directory of your choice (e.g. `C:/WurmMapGen`). Make note of this directory, you'll need to refer back to it later.
+- Extract the downloaded zip archive to a directory of your choice. It doesn't actually matter to the program where it's located on your hard drive, so place it somewhere that makes sense to you (e.g. `C:/WurmMapGen`). It should **not** go inside your XAMPP directory or inside your Wurm Unlimited server directory. Make note of the directory where you extracted it to, because you'll need to refer back to it later.
+  - On Windows 10, you can extract the archive by right-clicking it and selecting "Extract all..."
 - In this directory, you should now have the files `WurmMapGen.jar`, `WurmMapGen.properties` and a directory `template`.
   - If you don't see the file extensions (`.jar`, `.properties`) disable hiding extensions in the settings
     - *File* > *Change folder and search options* > tab *View* > disable *hide extensions for known file types*
