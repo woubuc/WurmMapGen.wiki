@@ -48,7 +48,7 @@ When you copy the path to a directory in Windows, it will use backslashes (`\`) 
 To run a .jar file with Java, you need to start it from the command prompt.
 
 - Open command prompt (also called terminal on some operating systems)
-- Navigate to the WurmMapGen directory using the `cd` command followed by a space and then the path to the directory where you extracted WurmMapGen in step 2, e.g. `cd C:/WurmMapGen`
+- Navigate to the WurmMapGen directory by entering `cd` followed by a space and the path to the directory where you extracted WurmMapGen in step 2 (e.g. `cd C:/WurmMapGen`), and then pressing enter,
 - Tell Java to run the .jar file with the following command: `java -jar WurmMapGen.jar`
 - It will display a bunch of output telling you what is happening. Once the application says something like "Map generated in __ms", it means your map has been generated.
   - I've tried to make error messages clear and simple, if something is wrong it will often tell you what the problem is. If it's not clear or you still can't get it working, ask for help in the thread on the Wurm forums, or create an [issue](https://github.com/woubuc/WurmMapGen/issues) on Github.
@@ -60,3 +60,21 @@ After the map has been generated, you should be able to view it.
 - Start the XAMPP server by opening the XAMPP control panel from the start menu, and clicking "start" next to the Apache module (it is possible that it will start automatically when you open the XAMPP control panel)
 - Open your webbrowser and navigate to `http://localhost/[directory]` (replace `[directory]` with the name of your directory in htdocs, e.g. `http://localhost/wurmmapgen`)
 - You should be able to see and use the interactive map
+
+## Step 5: Sharing the map
+If you're playing solo, you're already done! But you probably play together with others, and you want to give them access to your interactive map.
+
+### Local server (LAN)
+If you're just playing locally, and the other players are all on the same network as you, they can simply load the files served by your XAMPP server via your IP.
+
+- Open the command prompt from the start menu
+- Type `ipconfig` and press enter
+- You'll see some output about your internet connection. Find the line that starts with `IPv4 Address`
+- At the end of the dots there should be an IP address listed, formatted something like `192.168.x.xxx` (IP addresses on LAN normally always start with `192.168`).
+- Copy this IP address and send it to your friends
+- They can now visit your XAMPP server by opening their browser and navigating to `http://[your IP address]/[directory]`  (the same address as before, but with your IP address instead of `localhost`).
+
+### Public server
+If you run a local WU server that's exposed to the internet, I'll assume you know about port forwarding etc. Simply expose your XAMPP server (port 80 by default) in the same way.
+
+If you run a dedicated server (i.e. you don't run the server on your own computer), things get a bit more complicated, and that's beyond the scope of this guide as there are just too many variables to account for. High-level: either you can install Apache server on your vps and run the map generator directly on that machine, or you'll have to use something like rsync to copy the map files to a different machine and run Apache & the map generator there. However, this is not advised for non-technical users.
