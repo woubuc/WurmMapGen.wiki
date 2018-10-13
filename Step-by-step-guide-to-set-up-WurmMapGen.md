@@ -9,7 +9,7 @@ To view the generated map files, you need a web server to serve them. The most w
 For desktop systems, the easiest way to get an Apache server is to install XAMPP.
 
 - Download and install [XAMPP](https://www.apachefriends.org/index.html)
-- Open XAMPP and click on the button "Explorer" to the right, this will open the XAMPP install directory
+- Start the XAMPP Control Panel from the start menu and click on the button "Explorer" to the right, this will open the XAMPP install directory
 - Go to the `htdocs` directory
 - Create a new directory for your map files (e.g. `wurmmapgen`)
 - Make note of the path to this directory, you'll need this later to configure the save location for WurmMapGen
