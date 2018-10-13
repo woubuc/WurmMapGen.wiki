@@ -5,6 +5,8 @@
 - Extract the downloaded archive and place it in a directory of your choice (outside your Wurm server directory)
 - Adjust the [[settings in the properties file|Configuration]]
 
+If you're not sure how to use the map generator, check out the [step by step guide](https://github.com/woubuc/WurmMapGen/wiki/Step-by-step-guide-to-set-up-WurmMapGen).
+
 ### Running the map generator
 To start the application, just run the jar: `java -jar WurmMapGen.jar`.
 
